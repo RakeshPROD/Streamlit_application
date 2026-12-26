@@ -1,0 +1,13 @@
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+myenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.xls
+*.xlsx
+*.xlsm
+*.log
+excel_workbook_output/
